@@ -1,0 +1,229 @@
+## Example Config file
+baseURL: "https://cv.smoliicek.cz"
+theme: "terminalcv"
+title: "cv.smoliicek.cz"
+
+params:
+  version: "1.0.0"
+  description: "My terminal cv"
+  blog: false
+  prompt:
+    core:
+      text: "user@smolicekCV"
+      color: "pink"
+      before: "["
+      beforeColor: "red"
+      after: '\]'
+      afterColor: "red"
+      # separator: '-'
+    separator:
+      text: "-"
+      # color:
+    path:
+      before: "["
+      beforeColor: "red"
+      text: "~/terminalcv"
+      color: "blue"
+      after: '\]'
+      afterColor: "red"
+    extra:
+      text: ": "
+      color: "orange"
+
+  # promptColor: grey
+  # promptSimbols: ":~$"
+  # promptSimbolsColor: grey
+  startxLocation: https://smoliicek.cz
+  # useLess: true
+  listLS: true
+  exitLocation: "https://smoliicek.cz"
+  # exitMessage: "[Session completed, the browserwindow can be safely closed]"
+  source: true
+  #use a ‎ (blank character) if your first character of the ascii art is a whitespace
+  greeting: |
+    ‎                     _ _ _          _     
+                        | (_|_)        | |            Name: Vít Smolík
+     ___ _ __ ___   ___ | |_ _  ___ ___| | __         OS: Fedora Linux
+    / __| '_ ` _ \ / _ \| | | |/ __/ _ \ |/ /         Locale: cz, en, de
+    \__ \ | | | | | (_) | | | | (_|  __/   <          Personal Email: me@smoliicek.cz
+    |___/_| |_| |_|\___/|_|_|_|\___\___|_|\_\         Fedora Email: smoliicek@fedoraproject.org
+                                          
+                                          
+    Welcome to my terminal CV! Type 'help' to see a list of available commands.
+    Type startx to visit my blog, or just explore the terminal and have fun!
+
+  # bootsequence:
+  whois:
+    # settings:
+    #   useLess: true
+    details:
+      name: "Vít Smolík"
+      profession: "Student & IT Administrator"
+      location: "Czechia"
+      email: "me@smoliicek.cz & smoliicek@fedoraproject.org"
+      homelink: "https://smoliicek.cz"
+      description: |
+        IT? Linux? Gaming? you found me!
+        Born with a computer and a Linux live USB in hand
+        Fedora user and contributor
+
+  social:
+    # settings:
+    #   useLess: true
+    #   hideName: true
+    details:
+      - name: "Github"
+        url: "https://github.com/smoliicek"
+      - name: "Gitlab"
+        url: "https://gitlab.com/smoliicek"
+      - name: "Fedora Account System"
+        url: "https://accounts.fedoraproject.org/user/smoliicek/"
+      - name: "Instagram"
+        url: "https://instagram.com/smoliik.v"
+      - name: "Twitter"
+        url: "https://twitter.com/smoliiczech"
+
+  work:
+    # settings:
+    #   useLess: true
+    details:
+      - jobTitle: IT Administrator
+        color: red
+        # company: "-"
+        location: Czechia
+        date: June 2026 - Present
+        description: Setting up servers, managing Sharepoint and AD services, occasional tech support (reseting passwords, reinstalling apps/OSes)
+
+      - jobTitle: Fedora contributor
+        color: blue
+        company: "Fedora Project"
+        # location: somewhere elese
+        date: June 2026 - Present
+        description: Not a "job", but still something that deserves a mention. I'm currently helping with Infrastructure, Docs and welcoming new people to the Fedora project!
+
+  education:
+    details:
+      - courseName: Střední Průmyslová Škola Jihlava (Technical High School in Jihlava)
+        color: red
+        date: September 2025 - Present
+
+  skills:
+    settings:
+      useLess: false
+    details:
+      - name: Troubleshooting
+        percentage: 90
+
+      - name: Linux
+        percentage: 85
+        #description: or you can leave it comented
+
+      - name: Server management
+        percentage: 70
+
+      - name: 3D Modeling
+        percentage: 60
+
+      - name: Networking
+        percentage: 40
+
+      - name: Electrical engineering
+        percentage: 30
+
+  softskills:
+    # settings:
+    #   useLess: true
+    details:
+      - name: Writing
+        percentage: 90
+        description: I like writing, in all languages I know! Even though my blog is pretty empty now, I'm working on filling it with more articles soon!
+
+      - name: Self-learning
+        percentage: 80
+        #description:
+
+      - name: Team-work
+        #color:
+        percentage: 70
+
+      - name: Public-speaking
+        percentage: 40
+        description: I like presenting and speaking, even though I'm not really good at it, I enjoy it! I am currently participating in a high school parliament.
+
+  languages:
+    # settings:
+    #   useLess: true
+    details:
+      - name: Czech
+        color: Blue
+        percentage: 100
+        description: My native language
+
+      - name: English
+        color: Red
+        percentage: 85
+        description: Advanced communication skills
+
+      - name: German
+        percentage: 30
+        description: Basic communication skills
+
+  projects:
+    # settings:
+    #   useLess: true
+    details:
+      - title: Pufferstarted
+        color: red
+        date: since 2024
+        link: https://github.com/smoliicek/pufferstarter-cli
+        description: A CLI tool, that will help you control your PufferPanel servers.
+
+      - title: My Fedora Project contributions
+        date: since 2026
+        link: https://forge.fedoraproject.org/smoliicek
+
+  # publications:
+  #   # settings:
+  #   #   useLess: true
+  #   details:
+  #     - title: "Machine Learning for Terminal Enthusiasts"
+  #       color: green
+  #       authors: "John Doe, Jane Smith"
+  #       venue: "Journal of Terminal Computing, Vol. 42"
+  #       date: "2025"
+  #       link: "https://example.com/paper1"
+  #       description: "A comprehensive study on ML applications in terminal interfaces"
+
+  #     - title: "The Art of ASCII: Modern Approaches"
+  #       color: blue
+  #       authors: "John Doe"
+  #       venue: "International Conference on Text-Based Interfaces (ICTBI)"
+  #       date: "2024"
+  #       link: "https://example.com/paper2"
+  #       #description:
+
+  #     - title: "Understanding Command Line User Experience"
+  #       authors: "John Doe, Bob Wilson, Alice Brown"
+  #       venue: "ACM Transactions on Human-Computer Interaction"
+  #       date: "2023"
+  #       #link:
+  #       description: "Research on improving CLI usability and accessibility"
+
+  certifications:
+    # settings:
+    #   useLess: true
+    details:
+      - certName: "Microsoft Office Specialist: Excel Associate (Microsoft 365 Apps)"
+        company: Microsoft
+        date: June 16, 2025
+        badge: https://www.credly.com/badges/59c9d64f-f64d-4850-9ee6-554775d83997/public_url
+        #description: Lorem Ipsum
+
+  misc:
+    commandName: more
+    title: "What I enjoy, do and use in my free time"
+    titleColor: teal
+    content: |
+      I'm currently daily driving Fedora
+      I enjoy riding MTB, and I'm a competitive ballroom and latin dancer.
+      I like writing, speaking, playing rythm games and listening to music!
